@@ -1,0 +1,4 @@
+2026-12-21 20:27:26,346 - INFO - {"event_type": "PROCESS_STARTED", "pid": 18148, "ppid": 20808, "name": "msedge.exe", "username": "RITHVIK\\rithv"}
+2026-12-21 20:27:26,347 - INFO - {"event_type": "PROCESS_STARTED", "pid": 22516, "ppid": 20808, "name": "msedge.exe", "username": "RITHVIK\\rithv"}
+2026-12-21 20:27:26,347 - INFO - {"event_type": "PROCESS_STARTED", "pid": 22504, "ppid": 20808, "name": "msedge.exe", "username": "RITHVIK\\rithv"}
+2026-12-21 20:27:28,490 - INFO - {"event_type": "PROCESS_STARTED", "pid": 2616, "ppid": 1544, "name": "dllhost.exe", "username": "RITHVIK\\rithv"}
